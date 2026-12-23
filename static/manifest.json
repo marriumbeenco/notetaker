@@ -1,0 +1,14 @@
+{
+  "name": "Notetaker",
+  "short_name": "Notetaker",
+  "description": "Meeting notes in English and Urdu",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#171512",
+  "theme_color": "#171512",
+  "icons": [
+    { "src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

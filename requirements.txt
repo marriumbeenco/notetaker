@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+torchaudio==2.5.1
+pyannote.audio==3.4.0
+# newer versions of these two drag torch past what pyannote 3.x supports
+speechbrain==1.0.3
+pytorch-metric-learning<3
+huggingface_hub<1.0
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+groq
+google-genai
+numpy
+scipy
+soundfile
+imageio-ffmpeg

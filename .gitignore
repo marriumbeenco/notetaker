@@ -1,0 +1,18 @@
+# Private: keys, meetings, recordings, voices. Never upload these.
+.env
+.env.*
+!.env.example
+data/
+logs/
+*.log
+*.npz
+*.webm
+*.wav
+*.mp3
+*.flac
+
+# Recreated by setup.bat
+.venv/
+models/
+__pycache__/
+*.pyc

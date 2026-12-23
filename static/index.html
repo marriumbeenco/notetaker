@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notetaker</title>
+<link rel="stylesheet" href="/static/style.css?v=7">
+<!-- "?v=4" gives the icon a new address so Chrome drops its remembered "no icon" -->
+<link rel="icon" type="image/png" sizes="192x192" href="/static/icon-192.png?v=4">
+<link rel="icon" type="image/png" sizes="512x512" href="/static/icon-512.png?v=4">
+<link rel="shortcut icon" href="/favicon.ico?v=4">
+<link rel="manifest" href="/static/manifest.json?v=4">
+<meta name="theme-color" content="#171512">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="#/meetings"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#d8c29c"/><g transform="translate(-1.4 0)"><rect x="7.6" y="8.2" width="15.2" height="19.4" rx="2.2" fill="#f3e9d6" stroke="#1b1713" stroke-width="1.9"/><path d="M11 6.4v3.6" stroke="#1b1713" stroke-width="1.9" stroke-linecap="round"/><path d="M15 6.4v3.6" stroke="#1b1713" stroke-width="1.9" stroke-linecap="round"/><path d="M19 6.4v3.6" stroke="#1b1713" stroke-width="1.9" stroke-linecap="round"/><path d="M10.8 14.5h8.4M10.8 18.5h8.4M10.8 22.5h5" stroke="#1b1713" stroke-width="1.9" stroke-linecap="round"/><polygon points="18.75,27.38 23.21,25.44 31.61,10.77 26.58,7.89 18.18,22.56" fill="#d8c29c"/><polygon points="22.45,24.55 30.16,11.10 27.04,9.30 19.33,22.76" fill="#1b1713"/><polygon points="19.20,26.60 22.45,24.55 19.33,22.76" fill="#1b1713"/><path d="M22.45 24.55L19.33 22.76" stroke="#d8c29c" stroke-width="0.9"/></g></svg><span><span class="brand-name">Notetaker</span><span class="brand-sub">English &amp; Urdu meetings</span></span></a>
+  <nav>
+    <a href="#/meetings" data-nav="meetings"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Meetings</span></a>
+    <a href="#/new" data-nav="new"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" class="dot"/></svg><span class="nav-label">New meeting</span></a>
+    <a href="#/team" data-nav="team"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.9.8 3.1 2.6 3.5 5.2"/></svg><span>Team voices</span></a>
+  </nav>
+  <div class="side-foot">
+    <h4>Services</h4>
+    <div id="keys" class="keys"></div>
+    <button class="quit" onclick="quitApp()" title="Stop Notetaker (start it again with the desktop icon)">Quit app</button>
+  </div>
+</aside>
+<main id="view"></main>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js?v=7"></script>
+</body>
+</html>
